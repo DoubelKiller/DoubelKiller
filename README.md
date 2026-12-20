@@ -1,38 +1,44 @@
 ![Eduard Lych, Electrical Engineering at DTU. A robotic arm types hello world.](./robot-arm.svg)
 
-I’m an MSc student in Electrical Engineering at the **Technical University of Denmark (DTU)**. I build controllers for robots and use measurements to see how closely the hardware follows the model.
+### [Keyboard robot](https://github.com/terezeRafajova/34753-robotics-project-group3) &nbsp; `Python` `OCR` `Inverse kinematics`
 
-As a teaching assistant for **Control Engineering 1**, I helped students go from transfer functions to working robot controllers.
+Our robot at the **Technical University of Denmark** had to find the right keys even when we moved the keyboard between runs. I calibrated the camera and wrote the Python code that converted key positions into joint angles. In our demo, the arm typed `hello world` with a pen.
 
-## Selected projects
+## Control systems and electronics
 
-### A robotic arm that types
+<table>
+<tr>
+<td width="22%" align="center"><img src="./art/pitch-control.svg" width="172" alt="Wind turbine rotor"></td>
+<td width="78%"><strong>Wind turbine pitch control</strong> &nbsp; <code>MATLAB</code> <code>Simulink</code><br>
+For my bachelor’s thesis, I modelled the NREL 5 MW turbine. Under one simulated wind profile, faster PI tuning reduced RMS rotor speed error by <strong>55%</strong> but increased blade pitch travel by <strong>24%</strong>.
+<details><summary>How I checked the tower model</summary>
+Simulated steady-state tower deflection was 48.34 mm. An analytical calculation gave 48.35 mm, a difference of 0.01 mm.
+</details></td>
+</tr>
+<tr>
+<td width="22%" align="center"><img src="./art/mobile-robot.svg" width="172" alt="Mobile robot following a path"></td>
+<td width="78%"><strong>Mobile robot control</strong> &nbsp; <code>System identification</code> <code>PI control</code><br>
+I wrote firmware for Luna, estimated motor dynamics from wheel speeds and tuned the speed and turn rate controllers. I then compared travel time and accuracy across repeated runs with two driving strategies.</td>
+</tr>
+<tr>
+<td width="22%" align="center"><img src="./art/rear-light.svg" width="172" alt="Rear light circuit with a 30% duty cycle"></td>
+<td width="78%"><strong>DTU EcoCar rear lights</strong> &nbsp; <code>C/C++</code> <code>CAN</code> <code>PWM</code><br>
+I worked on the PCB, CAN bus and firmware for the LED rear lights. At a 30% duty cycle, I calculated an average strip current of <strong>49 mA</strong>, down from 162 mA at full brightness.</td>
+</tr>
+</table>
 
-I calibrated a camera, used OCR to locate keys and wrote Python code to translate their positions into joint angles. In the demo, the arm held a pen and typed `hello world` on a physical keyboard.
+## Embedded projects on GitHub
 
-### Mobile robot control
+- **[STM32 arcade game](https://github.com/mammuen/space-invaders)** · I worked on collision detection, menus and joystick input for our team’s game in C.
+- **[FPGA rear light controller](https://github.com/DoubelKiller/Lab3-Digital)** · A separate VHDL lab for the Basys 3 board covering turn signals, braking and hazard lights.
 
-I wrote firmware and estimated motor dynamics from measured wheel speeds. After tuning PI controllers for speed and turn rate, I ran repeated trials to compare two driving strategies on travel time and accuracy.
-
-### Wind turbine pitch control
-
-For my bachelor’s thesis, I modelled the NREL 5 MW turbine in MATLAB and Simulink. For one simulated wind profile, the faster PI controller reduced RMS rotor speed error by **55%** but increased total blade pitch travel by **24%**.
+As a teaching assistant for **Control Engineering 1** at DTU, I helped students tune controllers and interpret how their robots responded.
 
 <details>
-<summary>How I checked the tower model</summary>
+<summary>Tools and methods</summary>
 
-I compared steady-state tower deflection in the simulation with an analytical calculation. The results were 48.34 mm and 48.35 mm respectively, a difference of 0.01 mm.
-
-</details>
-
-### DTU EcoCar electronics
-
-I worked on the PCB, CAN bus communication and C/C++ firmware for the LED rear lights. Our team tested the circuit on a breadboard before moving to the PCB.
-
-## Tools I use
-
-- **Control** — MATLAB, Simulink, system identification, model predictive control and Kalman filters
+- **Control systems** — MATLAB, Simulink, system identification, model predictive control and Kalman filters
 - **Embedded systems** — C, C++, STM32, VHDL, UART, CAN and PWM
 - **Modelling and electronics** — Python, NumPy, KiCad and LTspice
 
-[View my digital electronics lab on GitHub](https://github.com/DoubelKiller/Lab3-Digital) · VHDL rear light controller for a Basys 3 board
+</details>
