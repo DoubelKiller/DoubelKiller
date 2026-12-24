@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="name info">
+<title id="name">Control pulses around the neutral command</title>
+<desc id="info">Three ideal zero to five volt control waveforms. The midpoint is 50 percent duty. These are control signals, not measured motor voltages.</desc>
+<rect width="1000" height="360" rx="14" fill="#102a40"/>
+<text x="28" y="41" fill="#83ecce" font-size="17" font-family="Arial, Helvetica, sans-serif">DUTY</text>
+<text x="174" y="41" fill="#83ecce" font-size="17" font-family="Arial, Helvetica, sans-serif">THREE PERIODS  /  LOGIC LEVEL 0–5 V</text>
+<text x="740" y="41" fill="#83ecce" font-size="17" font-family="Arial, Helvetica, sans-serif">MEAN</text>
+<text x="852" y="41" fill="#83ecce" font-size="17" font-family="Arial, Helvetica, sans-serif">COMMAND</text>
+<text x="28" y="106" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">30%</text>
+<text x="740" y="106" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">1.5 V</text>
+<text x="852" y="106" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">Side A</text>
+<path d="M174 64 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M354 64 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M534 64 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M174 114 H237.0 V74 H291.0 V114 H354 H417.0 V74 H471.0 V114 H534 H597.0 V74 H651.0 V114 H714" stroke="#88c9ff" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="28" y="198" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">50%</text>
+<text x="740" y="198" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">2.5 V</text>
+<text x="852" y="198" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">Neutral</text>
+<path d="M174 156 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M354 156 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M534 156 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M174 206 H219.0 V166 H309.0 V206 H354 H399.0 V166 H489.0 V206 H534 H579.0 V166 H669.0 V206 H714" stroke="#71e6c6" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="28" y="290" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">70%</text>
+<text x="740" y="290" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">3.5 V</text>
+<text x="852" y="290" fill="#edf6f9" font-size="22" font-family="Arial, Helvetica, sans-serif">Side B</text>
+<path d="M174 248 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M354 248 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M534 248 v60" stroke="#487086" stroke-dasharray="4 4"/>
+<path d="M174 298 H201.0 V258 H327.0 V298 H354 H381.0 V258 H507.0 V298 H534 H561.0 V258 H687.0 V298 H714" stroke="#ffc267" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="28" y="337" fill="#bdd5de" font-size="17" font-family="Arial, Helvetica, sans-serif">Ideal comparator model   /   Side labels indicate opposite directions. The motor has a separate supply.</text>
+</svg>

@@ -21,9 +21,24 @@ Simulated steady-state tower deflection was 48.34 mm. An analytical calculation 
 I wrote firmware for Luna, estimated motor dynamics from wheel speeds and tuned the speed and turn rate controllers. I then compared travel time and accuracy across repeated runs with two driving strategies.</td>
 </tr>
 <tr>
-<td width="22%" align="center"><img src="./art/rear-light.svg" width="172" alt="Rear light circuit with a 30% duty cycle"></td>
-<td width="78%"><strong>DTU EcoCar rear lights</strong> &nbsp; <code>C/C++</code> <code>CAN</code> <code>PWM</code><br>
-I worked on the PCB, CAN bus and firmware for the LED rear lights. At a 30% duty cycle, I calculated an average strip current of <strong>49 mA</strong>, down from 162 mA at full brightness.</td>
+<td width="22%" align="center"><a href="./projects/ecocar-rear-lights"><img width="172" src="./projects/ecocar-rear-lights/assets/ecocar.jpg" alt="EcoCar rear lights in the workshop"></a></td>
+<td width="78%"><strong><a href="./projects/ecocar-rear-lights">DTU EcoCar rear lights</a></strong> &nbsp; <code>C/C++ · PCB · PWM</code><br>
+Our team combined four LED channels on one board. We used 30% duty for running lights and full duty for braking. We tested the lamps with simulated inputs. Vehicle CAN integration remained open.</td>
+</tr>
+<tr>
+<td width="22%" align="center"><a href="./projects/regbot-position"><img width="172" src="./projects/regbot-position/assets/position-test.png" alt="Measured and simulated position over time"></a></td>
+<td width="78%"><strong><a href="./projects/regbot-position">RegBot · Stopping at 0.50 m</a></strong> &nbsp; <code>MATLAB · Simulink · PI control</code><br>
+We identified a model from a 3 to 4 V motor step. On the floor the robot reached the target more slowly than the model predicted. The plots show how the position response changed when we moved the lead filter.</td>
+</tr>
+<tr>
+<td width="22%" align="center"><a href="./projects/regbot-balance"><img width="172" src="./projects/regbot-balance/assets/regbot.jpg" alt="The two-wheeled RegBot used for the experiments"></a></td>
+<td width="78%"><strong><a href="./projects/regbot-balance">RegBot · Driving while balancing</a></strong> &nbsp; <code>Cascaded control · Robot testing</code><br>
+Four control loops kept our robot upright through a series of turns. In a separate straight run it reached <strong>1.98 m</strong> on a 2.00 m command before returning.</td>
+</tr>
+<tr>
+<td width="22%" align="center"><a href="./projects/motor-positioning"><img width="172" src="./projects/motor-positioning/assets/feedback.png" alt="LabVIEW motor drive and optical feedback diagram"></a></td>
+<td width="78%"><strong><a href="./projects/motor-positioning">Target carriage positioning</a></strong> &nbsp; <code>LabVIEW · PWM · H-bridge</code><br>
+We used optical feedback to track the carriage and slow it near the target. Our LabVIEW panel shows the position error and a neutral command at 50% duty.</td>
 </tr>
 </table>
 
