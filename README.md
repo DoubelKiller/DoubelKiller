@@ -21,23 +21,23 @@ Simulated steady-state tower deflection was 48.34 mm. An analytical calculation 
 I wrote firmware for Luna, estimated motor dynamics from wheel speeds and tuned the speed and turn rate controllers. I then compared travel time and accuracy across repeated runs with two driving strategies.</td>
 </tr>
 <tr>
-<td width="22%" align="center"><a href="./projects/ecocar-rear-lights"><img width="172" src="./projects/ecocar-rear-lights/assets/ecocar.jpg" alt="EcoCar rear lights in the workshop"></a></td>
-<td width="78%"><strong><a href="./projects/ecocar-rear-lights">DTU EcoCar rear lights</a></strong> &nbsp; <code>C/C++ · PCB · PWM</code><br>
+<td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/EcoCar%20Rear%20Lights"><img width="172" src="./projects/EcoCar%20Rear%20Lights/assets/ecocar.jpg" alt="EcoCar rear lights in the workshop"></a></td>
+<td width="78%"><strong><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/EcoCar%20Rear%20Lights">DTU EcoCar rear lights</a></strong> &nbsp; <code>C/C++ · PCB · PWM</code><br>
 Our team combined four LED channels on one board. We used 30% duty for running lights and full duty for braking. We tested the lamps with simulated inputs. Vehicle CAN integration remained open.</td>
 </tr>
 <tr>
-<td width="22%" align="center"><a href="./projects/regbot-position"><img width="172" src="./projects/regbot-position/assets/position-test.png" alt="Measured and simulated position over time"></a></td>
-<td width="78%"><strong><a href="./projects/regbot-position">RegBot · Stopping at 0.50 m</a></strong> &nbsp; <code>MATLAB · Simulink · PI control</code><br>
+<td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/RegBot%20Position%20Control"><img width="172" src="./projects/RegBot%20Position%20Control/assets/position-test.png" alt="Measured and simulated position over time"></a></td>
+<td width="78%"><strong><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/RegBot%20Position%20Control">RegBot · Stopping at 0.50 m</a></strong> &nbsp; <code>MATLAB · Simulink · PI control</code><br>
 We identified a model from a 3 to 4 V motor step. On the floor the robot reached the target more slowly than the model predicted. The plots show how the position response changed when we moved the lead filter.</td>
 </tr>
 <tr>
-<td width="22%" align="center"><a href="./projects/regbot-balance"><img width="172" src="./projects/regbot-balance/assets/regbot.jpg" alt="The two-wheeled RegBot used for the experiments"></a></td>
-<td width="78%"><strong><a href="./projects/regbot-balance">RegBot · Driving while balancing</a></strong> &nbsp; <code>Cascaded control · Robot testing</code><br>
+<td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/RegBot%20Balance%20Control"><img width="172" src="./projects/RegBot%20Balance%20Control/assets/regbot.jpg" alt="The two-wheeled RegBot used for the experiments"></a></td>
+<td width="78%"><strong><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/RegBot%20Balance%20Control">RegBot · Driving while balancing</a></strong> &nbsp; <code>Cascaded control · Robot testing</code><br>
 Four control loops kept our robot upright through a series of turns. In a separate straight run it reached <strong>1.98 m</strong> on a 2.00 m command before returning.</td>
 </tr>
 <tr>
-<td width="22%" align="center"><a href="./projects/motor-positioning"><img width="172" src="./projects/motor-positioning/assets/feedback.png" alt="LabVIEW motor drive and optical feedback diagram"></a></td>
-<td width="78%"><strong><a href="./projects/motor-positioning">Target carriage positioning</a></strong> &nbsp; <code>LabVIEW · PWM · H-bridge</code><br>
+<td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/LabVIEW%20Motor%20Positioning"><img width="172" src="./projects/LabVIEW%20Motor%20Positioning/assets/feedback.png" alt="LabVIEW motor drive and optical feedback diagram"></a></td>
+<td width="78%"><strong><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/LabVIEW%20Motor%20Positioning">Target carriage positioning</a></strong> &nbsp; <code>LabVIEW · PWM · H-bridge</code><br>
 We used optical feedback to track the carriage and slow it near the target. Our LabVIEW panel shows the position error and a neutral command at 50% duty.</td>
 </tr>
 </table>
@@ -46,7 +46,7 @@ We used optical feedback to track the carriage and slow it near the target. Our 
 
 - **[Space Adventures](https://github.com/mammuen/space-invaders)** · I wrote the asteroid logic, menus and digital joystick controls in C for our STM32 game. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/space-adventures.md)
 - **[Digital Electronics 1](https://github.com/DoubelKiller/Lab3-Digital)** · Our team built a six-lamp controller and a four-bit adder in VHDL for Basys 3. Simulation covered 144 controller cases and all 256 input pairs for the adder. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/digital-electronics.md)
-- **[Digital Electronics 2 · FPGA vending machine](https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/fpga-vending-machine)** · Our team used Chisel on Basys 3 to manage credit, stock and a four-digit display. The case follows the last can through a sale and refill, then traces a one-clock display error. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/digital-electronics-2.md)
+- **[Digital Electronics 2 · FPGA vending machine](https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/FPGA%20Vending%20Machine)** · Our team used Chisel on Basys 3 to manage credit, stock and a four-digit display. The case follows the last can through a sale and refill, then traces a one-clock display error. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/digital-electronics-2.md)
 
 As a teaching assistant for **Control Engineering 1** at DTU, I helped students tune controllers and interpret how their robots responded.
 

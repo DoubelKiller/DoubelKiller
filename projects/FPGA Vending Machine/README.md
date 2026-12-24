@@ -24,8 +24,8 @@ From an existing checkout, change into this folder. To fetch just this project a
 ```sh
 git clone --filter=blob:none --sparse https://github.com/DoubelKiller/DoubelKiller.git
 cd DoubelKiller
-git sparse-checkout set projects/fpga-vending-machine
-cd projects/fpga-vending-machine
+git sparse-checkout set "projects/FPGA Vending Machine"
+cd "projects/FPGA Vending Machine"
 ```
 
 | Command | Requirements | What runs |
