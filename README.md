@@ -30,7 +30,7 @@ I worked on the PCB, CAN bus and firmware for the LED rear lights. At a 30% duty
 ## Embedded projects on GitHub
 
 - **[Space Adventures](https://github.com/mammuen/space-invaders)** · I wrote the asteroid logic, menus and digital joystick controls in C for our STM32 game. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/space-adventures.md)
-- **[FPGA rear light controller](https://github.com/DoubelKiller/Lab3-Digital)** · A separate VHDL lab for the Basys 3 board covering turn signals, braking and hazard lights.
+- **[Digital Electronics 1](https://github.com/DoubelKiller/Lab3-Digital)** · Our team built a six-lamp controller and a four-bit adder in VHDL for Basys 3. Simulation covered 144 controller cases and all 256 input pairs for the adder. [Engineering case study](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/digital-electronics.md)
 
 As a teaching assistant for **Control Engineering 1** at DTU, I helped students tune controllers and interpret how their robots responded.
 
