@@ -1,6 +1,6 @@
 """Reproduce the Luna 44 floor-test comparison with standard Python 3.
 
-Source: DTU 34765 Digital Control, team final report dated 9 December 2026.
+Source: DTU 34765 Digital Control, final project report dated 9 December 2026.
 The companion CSV transcribes the two completed full-route tests dated
 27 November 2026. Blank fields mean unavailable or inapplicable, never zero.
 

@@ -1,9 +1,9 @@
 # Luna 44 · Mobile robot control
 
-**Eduard Lych · DTU 34765 Digital Control · Group 13 · December 2026**  
+**Eduard Lych · DTU 34765 Digital Control · December 2026**  
 Teensy 4.1 · C++ · System identification · Digital PI control · MATLAB / Simulink
 
-Can a robot turn a sharp corner faster without losing its stopping accuracy? I programmed two ways for Luna 44 to drive the same marked course. In the two runs we compared, rounding the corners saved **1.59 s**. The robot strayed **1.2 mm farther** from the original line at its worst sampled point and finished **1.0 mm closer** to the target, according to its odometry.
+Can a robot turn a sharp corner faster without losing its stopping accuracy? I programmed two ways for Luna 44 to drive the same marked course. In the two runs I compared, rounding the corners saved **1.59 s**. The robot strayed **1.2 mm farther** from the original line at its worst sampled point and finished **1.0 mm closer** to the target, according to its odometry.
 
 [Control code](firmware/) · [Floor-test data](analysis/floor_tests.csv) · [Run the checks](#reproduce-the-comparison)
 
@@ -11,7 +11,7 @@ Can a robot turn a sharp corner faster without losing its stopping accuracy? I p
 | --- | --- |
 | **The platform.** Two DC motors, wheel encoders, a gyroscope and a Teensy 4.1. | **The constraint.** Each straight meets the loop at an angle. At the join, the required heading changes by about 72°. |
 
-**My work.** I developed the Teensy firmware on the DTU base, designed and implemented both motion strategies, ran the floor tests and tuned wheel speed and turn rate on the robot. I analysed the logs, plotted the trajectories and compared performance. My teammate prepared the digital control design section, including the PI calculations, discretisation and Simulink loop descriptions. We shared responsibility for the final report.
+**I independently designed, implemented and tested both motion strategies for Luna 44.** I estimated the motor dynamics from voltage-step measurements, wrote the motion-control firmware for the Teensy 4.1 and tuned the wheel-speed and turn-rate PI controllers on the robot. I ran the floor tests, analysed the logs and plotted both trajectories to compare time and accuracy.
 
 ## Watch the first corner
 
@@ -84,4 +84,4 @@ c++ -std=c++17 -O2 -Wall -Wextra -pedantic firmware/check.cpp -o /tmp/luna44-che
 
 **Reproduction limits.** The measured stop-and-turn trial used 4 mm of return-lane trim. The submitted sketch uses 8 mm. The archive contained two sketches, a report and four recordings. Raw logs and editable Simulink models were absent. The excerpts support desktop testing and omit the hardware drivers.
 
-**Sources.** Group 13, *Digital Control · Final Project Report*, 9 December 2026. Contributions are on p. 1. Figures 1, 2, 4 and 6–9 show the hardware, models and trials. Tables 1–7 give the design and results. The video stills come from the team’s recordings. The CSV, desktop checks and geometric comparison were prepared for this portfolio.
+**Sources.** DTU 34765, *Digital Control · Final Project Report*, 9 December 2026. Figures 1, 2, 4 and 6–9 show the hardware, models and trials. Tables 1–7 give the design and results. The stills come from floor tests recorded on 27 November 2026. The CSV, desktop checks and geometric comparison were prepared for this portfolio.

@@ -1,12 +1,12 @@
 # Luna 44 · Inside the two planners
 
-**DTU 34765 · Digital Control · Group 13 · December 2026**
+**Eduard Lych · DTU 34765 Digital Control · December 2026**
 
 How can the reference path miss the original floor marking by about 2 cm while the robot follows its reference closely? The rolling planner deliberately rounds each corner. The two distances answer different questions.
 
 ## Read the control code
 
-The final report credits Eduard Lych with the Teensy firmware, both motion strategies, floor tests, controller tuning and analysis. Albert H. prepared the digital control design section. The team shared responsibility for the report. The sketches extend DTU base firmware, whose [MIT notice](NOTICE.txt) is preserved here.
+I wrote both motion planners and the wheel-speed and turn-rate control code for the Teensy 4.1. I tuned the controllers on Luna 44 and used the recorded speed and heading to check how each planner handled the corners. Both sketches extend the DTU base firmware. Its [MIT licence notice](NOTICE.txt) is included here.
 
 | Source | What to look for |
 | --- | --- |

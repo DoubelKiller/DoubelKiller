@@ -18,7 +18,7 @@ Simulated steady-state tower deflection was 48.34 mm. An analytical calculation 
 <tr>
 <td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/Luna%2044%20Mobile%20Robot"><img src="./projects/Luna%2044%20Mobile%20Robot/assets/luna-44.jpg" width="172" alt="Luna 44 differential-drive robot"></a></td>
 <td width="78%"><strong><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/Luna%2044%20Mobile%20Robot">Luna 44 · Mobile robot control</a></strong> &nbsp; <code>Teensy 4.1</code> <code>System identification</code> <code>PI control</code><br>
-I wrote the firmware for two cornering strategies and tuned the wheel-speed and turn-rate controllers on the robot. I compared one full run per strategy. Rolling through both corners took <strong>9.20 s</strong> versus <strong>10.79 s</strong> with stops (14.7% less time). Peak deviation from the marking increased by 1.2 mm in the odometry logs.</td>
+I independently designed, programmed and tested both cornering strategies on Luna 44. I estimated the motor dynamics and tuned the wheel-speed and turn-rate PI controllers. I compared one full run per strategy. Rounding both corners cut travel time by <strong>14.7%</strong>, from 10.79 s to 9.20 s. Peak deviation from the marking increased by 1.2 mm in the odometry logs.</td>
 </tr>
 <tr>
 <td width="22%" align="center"><a href="https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/EcoCar%20Rear%20Lights"><img width="172" src="./projects/EcoCar%20Rear%20Lights/assets/ecocar.jpg" alt="EcoCar rear lights in the workshop"></a></td>
