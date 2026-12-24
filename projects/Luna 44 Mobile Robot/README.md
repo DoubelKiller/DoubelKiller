@@ -1,5 +1,7 @@
 # Luna 44 · Mobile robot control
 
+> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/luna-mobile-robot). This copy preserves the original portfolio links.
+
 **Eduard Lych · DTU 34765 Digital Control · December 2026**  
 Teensy 4.1 · C++ · System identification · Digital PI control · MATLAB / Simulink
 

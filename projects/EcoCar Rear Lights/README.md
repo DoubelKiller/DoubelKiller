@@ -1,5 +1,7 @@
 # DTU Roadrunners · EcoCar rear lights
 
+> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/ecocar-electronics). This copy preserves the original portfolio links.
+
 **Eduard Lych · Electrical Engineering Project · DTU 34720 · Group 1 · Spring 2025**
 
 A running light stays on for much of a race. A brake light needs to stand out immediately. Our team used the same lower red strip for both jobs. It runs at **30% duty** during normal driving. Braking switches it to full power and brings on two more red strips.

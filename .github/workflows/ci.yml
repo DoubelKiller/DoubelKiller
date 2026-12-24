@@ -1,0 +1,42 @@
+name: Portfolio checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portfolio:
+    name: Profile links and motor PWM model
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 checks/portfolio.py
+      - name: Check all 101 duty cycles and regenerate the LabVIEW illustration
+        working-directory: projects/LabVIEW Motor Positioning
+        run: |
+          python3 pwm.py
+          git diff --exit-code -- assets/duty.svg
+  stm32:
+    name: STM32 collision regression and GPIO
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check out the team sources at the reviewed revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: mammuen/space-invaders
+          ref: 5bfd8845b37bf1ec0cad4b2dcca16004a9515e5a
+          path: team
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compare both revisions on the host
+        run: sh checks/space-adventures.sh team

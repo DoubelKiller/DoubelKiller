@@ -1,5 +1,7 @@
 # FPGA vending machine
 
+> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vending-machine). This copy preserves the original portfolio links.
+
 **Digital Electronics 2 · DTU 02139 · Group 12 · May 2024**  
 Chisel / Scala · Verilog · Basys 3 · ChiselTest · Icarus Verilog
 

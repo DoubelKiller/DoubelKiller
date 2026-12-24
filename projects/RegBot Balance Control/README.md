@@ -1,5 +1,7 @@
 # RegBot · Driving while balancing
 
+> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/regbot-control-systems/tree/main/balance). This copy preserves the original portfolio links.
+
 **DTU 34721 · Linear Control Design 1** &nbsp; / &nbsp; Cascaded control, MATLAB, Simulink, robot missions
 
 A two-wheeled robot has to move its wheels just to stay upright. What happens when those same wheels also have to steer through four corners or stop at a precise point?

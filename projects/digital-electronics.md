@@ -1,5 +1,7 @@
 # Digital Electronics 1
 
+> [Current case study and verification](https://github.com/DoubelKiller/fpga-digital-design/blob/main/vhdl/CASE-STUDY.md). This page preserves earlier links.
+
 **[Eduard Lych](https://github.com/DoubelKiller) · Technical University of Denmark · DTU 02138 · Autumn 2025**
 
 A driver turns left, brakes and then switches on the hazard lights. Which of the six lamps should light up at each step? Our team built a VHDL controller for this sequence on a Basys 3 FPGA. We also built a four-bit adder and a number classifier, then explored the timing and area costs of different logic designs.

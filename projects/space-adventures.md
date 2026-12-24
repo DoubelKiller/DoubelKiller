@@ -10,6 +10,15 @@ I wrote the asteroid module, packed five digital joystick signals into a single 
 
 [Team repository](https://github.com/mammuen/space-invaders) · [Reviewed revision, 19 January 2024](https://github.com/mammuen/space-invaders/tree/5bfd8845b37bf1ec0cad4b2dcca16004a9515e5a) · [Respawn change](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b)
 
+[Standalone regression test](../checks/space-adventures.sh) · [GitHub Actions](https://github.com/DoubelKiller/DoubelKiller/actions/workflows/ci.yml)
+
+To compare the two revisions with GCC from the root of this portfolio, run
+
+```sh
+git clone https://github.com/mammuen/space-invaders.git
+sh checks/space-adventures.sh space-invaders
+```
+
 ## How the firmware works
 
 The [main loop](https://github.com/mammuen/space-invaders/blob/5bfd8845b37bf1ec0cad4b2dcca16004a9515e5a/Src/main.c#L144-L228) updates and draws objects, reads controls and processes collisions. The timer interrupt only clears the update flag and increments a shared counter. The foreground code decides when to do the work.

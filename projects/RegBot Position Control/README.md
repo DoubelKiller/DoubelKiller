@@ -1,5 +1,7 @@
 # RegBot · Stopping at half a metre
 
+> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/regbot-control-systems/tree/main/position). This copy preserves the original portfolio links.
+
 **DTU 34721 · Linear Control Design 1** &nbsp; / &nbsp; System identification, MATLAB, Simulink, hardware testing
 
 The two motors turned at different speeds under the same voltage. To make the robot stop at **0.50 m**, our team measured how each wheel responded, built a model from both wheels and used position feedback to decide how hard to drive the motors.

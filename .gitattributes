@@ -1,0 +1,6 @@
+# Preserve old deep links without counting archived source copies twice.
+"projects/Luna 44 Mobile Robot/**" linguist-vendored
+"projects/RegBot Position Control/**" linguist-vendored
+"projects/RegBot Balance Control/**" linguist-vendored
+"projects/EcoCar Rear Lights/**" linguist-vendored
+"projects/FPGA Vending Machine/**" linguist-vendored
