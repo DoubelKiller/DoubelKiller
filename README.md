@@ -41,8 +41,14 @@ Our team used one LED strip for running lights at 30% duty and braking at full p
 
 ## Modelling and electronics
 
-**[Wind turbine pitch control · BSc thesis](https://github.com/DoubelKiller/wind-turbine-control)** &nbsp; `MATLAB` `Simulink`  
-I modelled the NREL 5 MW turbine. Under one simulated wind profile, faster PI tuning reduced RMS rotor speed error by **55.1%** and increased blade pitch travel by **24.4%**. [MATLAB design](https://github.com/DoubelKiller/wind-turbine-control/blob/main/pitch_design.m) · [Replay the results](https://github.com/DoubelKiller/wind-turbine-control#run-the-comparison)
+<table>
+<tr>
+<td width="29%"><a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/results"><img width="220" src="https://raw.githubusercontent.com/DoubelKiller/wind-turbine-control/main/figures/wind-2.png" alt="Wind input and simulated rotor speeds under two pitch controllers"></a></td>
+<td width="71%"><strong><a href="https://github.com/DoubelKiller/wind-turbine-control">Wind turbine pitch control · BSc thesis</a></strong> &nbsp; <code>MATLAB</code> <code>Simulink</code><br>
+I modelled a 5 MW turbine with a flexible tower and compared two PI pitch controllers. Across three simulated wind tests, my frequency-domain design reduced RMS rotor speed error by <strong>55–69%</strong> at the cost of <strong>18–26%</strong> more blade pitch travel.<br>
+<a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/models">Simulink models</a> · <a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/results">Thesis figures</a> · <a href="https://github.com/DoubelKiller/wind-turbine-control#run-the-comparison">Run the comparison</a></td>
+</tr>
+</table>
 
 <details>
 <summary>How I checked the tower model</summary>
