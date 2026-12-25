@@ -1,71 +1,49 @@
 ![Eduard Lych, Electrical Engineering at DTU. A robotic arm types hello world.](./robot-arm.svg)
 
-I’m an **MSc student in Electrical Engineering at DTU**. I build and test control systems on real robots. As a teaching assistant for Control Engineering 1, I helped students tune controllers and interpret their test runs.
+I’m an **MSc student in Electrical Engineering at DTU** specialising in automation and robotics. I design feedback controllers in MATLAB and Simulink and write C++ firmware for robots. As a teaching assistant at DTU, I helped students tune controllers and interpret their test runs.
 
-I’m looking for a **part-time engineering role in the Copenhagen area**.
+**Looking for part-time engineering work in Copenhagen** · [CV (PDF)](https://github.com/DoubelKiller/DoubelKiller/blob/main/Eduard-Lych-CV.pdf) · [Contact via GitHub (public issue)](https://github.com/DoubelKiller/DoubelKiller/issues/new)
 
-## Robotics and control
-
-<table>
-<tr>
-<td width="29%"><a href="https://github.com/DoubelKiller/luna-mobile-robot"><img width="220" src="https://raw.githubusercontent.com/DoubelKiller/luna-mobile-robot/main/assets/hero.jpg" alt="Luna 44 approaching the junction between the straight and circular track"></a></td>
-<td width="71%"><strong><a href="https://github.com/DoubelKiller/luna-mobile-robot">Luna 44 · Mobile robot control</a></strong> &nbsp; <code>C++</code> <code>PI control</code><br>
-I wrote the Teensy 4.1 firmware and tuned the wheel-speed and turn-rate controllers. I compared one full run per strategy. Rounding both corners cut travel time by <strong>14.7%</strong> (10.79 to 9.20 s). Peak deviation from the marking rose by 1.2 mm according to odometry.<br>
-<a href="https://github.com/DoubelKiller/luna-mobile-robot/tree/main/firmware">Firmware</a> · <a href="https://github.com/DoubelKiller/luna-mobile-robot/blob/main/analysis/floor_tests.csv">Run data</a> · <a href="https://github.com/DoubelKiller/luna-mobile-robot#reproduce-the-comparison">Run the checks</a></td>
-</tr>
-</table>
-
-**[Keyboard robot](https://github.com/DoubelKiller/keyboard-robot-vision)** &nbsp; `Python` `OCR` `Inverse kinematics`  
-I calibrated the wrist camera and wrote the code that turns key positions into joint angles. Our arm typed `hello world` with a stylus. [Replay two real photos](https://github.com/DoubelKiller/keyboard-robot-vision#run-the-demo) without a robot. [Pixel coordinates](https://github.com/DoubelKiller/keyboard-robot-vision/blob/main/keyboard.py) · [Kinematics](https://github.com/DoubelKiller/keyboard-robot-vision/blob/main/kinematics.py)
+## Selected projects
 
 <table>
 <tr>
-<td width="29%"><a href="https://github.com/DoubelKiller/regbot-control-systems"><img width="220" src="https://raw.githubusercontent.com/DoubelKiller/regbot-control-systems/main/balance/assets/square.png" alt="RegBot’s logged path through the four turns"></a></td>
-<td width="71%"><strong><a href="https://github.com/DoubelKiller/regbot-control-systems">RegBot · Balancing on two wheels</a></strong>   <code>MATLAB</code> <code>Simulink</code><br>
-Our team used four feedback loops to keep RegBot upright through turns. In a separate straight run it reached <strong>1.98 m</strong> on a 2.00 m command.<br><a href="https://github.com/DoubelKiller/regbot-control-systems/tree/main/position">Position control</a> · <a href="https://github.com/DoubelKiller/regbot-control-systems/blob/main/position/replay.py">Replay the model</a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/DoubelKiller/wind-turbine-control"><img width="100%" src="./art/turbine.svg" alt="5 MW turbine and the simulated rotor speed response of two pitch controllers"></a>
+<p><strong><a href="https://github.com/DoubelKiller/wind-turbine-control">Wind turbine pitch control · BSc thesis</a></strong><br>
+<code>MATLAB</code> <code>Simulink</code> <code>PI control</code></p>
+<p>I modelled a 5 MW turbine with a flexible tower. In three wind simulations, my PI design cut RMS rotor speed error by <strong>55–69%</strong> compared with a second tuning. Blade pitch travel rose by 18–26%.</p>
+<a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/models">Models</a> · <a href="https://github.com/DoubelKiller/wind-turbine-control#follow-up-study-with-40-new-wind-inputs">40 follow-up comparisons</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DoubelKiller/luna-mobile-robot"><img width="100%" src="https://raw.githubusercontent.com/DoubelKiller/luna-mobile-robot/main/assets/hero.jpg" alt="Luna 44 at the junction between a straight and a circular track"></a>
+<p><strong><a href="https://github.com/DoubelKiller/luna-mobile-robot">Luna 44 · Mobile robot control</a></strong><br>
+<code>C++</code> <code>Teensy 4.1</code> <code>System identification</code></p>
+<p>I identified the motor dynamics and tuned the wheel-speed and turn-rate controllers. In one run per strategy, rolling turns cut travel time from <strong>10.79 to 9.20 s</strong>. Peak deviation rose by 1.2 mm in odometry.</p>
+<a href="https://github.com/DoubelKiller/luna-mobile-robot/tree/main/firmware">Firmware</a> · <a href="https://github.com/DoubelKiller/luna-mobile-robot#watch-the-first-corner">Watch the turn</a> · <a href="https://github.com/DoubelKiller/luna-mobile-robot/blob/main/analysis/floor_tests.csv">Run data</a>
+</td>
 </tr>
-</table>
-
-## Embedded systems
-
-**[STM32 firmware · Space Adventures](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/space-adventures.md)** &nbsp; `Embedded C` `GPIO`  
-I wrote the asteroid logic, digital joystick controls and menus. I fixed a bug that left a slot empty after a collision. A host test reproduced the failure and verified the fix. [My change](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b) · [Host test](https://github.com/DoubelKiller/DoubelKiller/blob/main/checks/space-adventures.sh) · [Team repository](https://github.com/mammuen/space-invaders)
-
-<table>
 <tr>
-<td width="29%"><a href="https://github.com/DoubelKiller/ecocar-electronics"><img width="220" src="https://raw.githubusercontent.com/DoubelKiller/ecocar-electronics/main/assets/ecocar.jpg" alt="Rear lights fitted to the carbon-fibre tail of the EcoCar"></a></td>
-<td width="71%"><strong><a href="https://github.com/DoubelKiller/ecocar-electronics">DTU EcoCar · Rear lights</a></strong>   <code>PCB</code> <code>PWM</code><br>
-Our team used one LED strip for running lights at 30% duty and braking at full power. We tested the board with simulated inputs.<br><a href="https://github.com/DoubelKiller/ecocar-electronics/blob/main/assets/pcb-layout.png">PCB layout</a> · <a href="https://github.com/DoubelKiller/ecocar-electronics/blob/main/verify.cpp">Firmware test</a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/DoubelKiller/keyboard-robot-vision"><img width="100%" src="https://raw.githubusercontent.com/DoubelKiller/keyboard-robot-vision/main/examples/key-fit.jpg" alt="Wrist camera image with detected letters in teal and inferred key positions in amber"></a>
+<p><strong><a href="https://github.com/DoubelKiller/keyboard-robot-vision">Keyboard robot · Vision and kinematics</a></strong><br>
+<code>Python</code> <code>OpenCV</code> <code>OCR</code></p>
+<p>I calibrated the wrist camera and wrote the code that converts key positions into joint angles. Our four-joint arm typed <strong>hello world</strong> with a stylus. The demo shows how to locate keys the camera can barely see.</p>
+<a href="https://github.com/DoubelKiller/keyboard-robot-vision#run-the-demo">Replay two photos</a> · <a href="https://github.com/DoubelKiller/keyboard-robot-vision/blob/main/kinematics.py">Inverse kinematics</a>
+</td>
+<td width="50%" valign="top">
+<p align="center"><a href="https://github.com/DoubelKiller/regbot-control-systems"><img width="81%" src="https://raw.githubusercontent.com/DoubelKiller/regbot-control-systems/main/balance/assets/regbot.jpg" alt="RegBot, the two-wheeled platform used in our balancing experiments"></a></p>
+<p><strong><a href="https://github.com/DoubelKiller/regbot-control-systems">RegBot · Balancing on two wheels</a></strong><br>
+<code>MATLAB</code> <code>Simulink</code> <code>Feedback control</code></p>
+<p>Our team used four feedback loops to keep RegBot upright through turns. In a separate straight run it reached <strong>1.98 m</strong> on a 2.00 m command. We also investigated why the robot moved more slowly under load.</p>
+<a href="https://github.com/DoubelKiller/regbot-control-systems/tree/main/balance">Balance tests</a> · <a href="https://github.com/DoubelKiller/regbot-control-systems/tree/main/position">Position control</a>
+</td>
 </tr>
 </table>
 
-## Modelling and electronics
+## Electronics and embedded software
 
-<table>
-<tr>
-<td width="29%"><a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/results"><img width="220" src="https://raw.githubusercontent.com/DoubelKiller/wind-turbine-control/main/figures/wind-2.png" alt="Wind input and simulated rotor speeds under two pitch controllers"></a></td>
-<td width="71%"><strong><a href="https://github.com/DoubelKiller/wind-turbine-control">Wind turbine pitch control · BSc thesis</a></strong> &nbsp; <code>MATLAB</code> <code>Simulink</code><br>
-I modelled a 5 MW turbine with a flexible tower and compared two PI pitch controllers. Across three simulated wind tests, my frequency-domain design reduced RMS rotor speed error by <strong>55–69%</strong> at the cost of <strong>18–26%</strong> more blade pitch travel.<br>
-<a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/models">Simulink models</a> · <a href="https://github.com/DoubelKiller/wind-turbine-control/tree/main/results">Thesis figures</a> · <a href="https://github.com/DoubelKiller/wind-turbine-control#run-the-comparison">Run the comparison</a></td>
-</tr>
-</table>
-
-<details>
-<summary>How I checked the tower model</summary>
-
-Steady-state tower deflection was 48.34 mm in simulation and 48.35 mm in the analytical calculation.
-
-</details>
-
-- **[FPGA rear lights and arithmetic](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vhdl)** · VHDL on Basys 3. Simulation covered 144 controller cases and all 256 pairs of four-bit inputs. [Case study](https://github.com/DoubelKiller/fpga-digital-design/blob/main/vhdl/CASE-STUDY.md) · [Original repository](https://github.com/DoubelKiller/Lab3-Digital)
-- **[FPGA vending machine](https://github.com/DoubelKiller/fpga-digital-design/blob/main/vending-machine/CASE-STUDY.md)** · Chisel and Verilog. A regression test exposes a one-cycle display error in the original group design. [Tests and revision](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vending-machine)
-- **[LabVIEW motor positioning](https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/LabVIEW%20Motor%20Positioning)** · Our team used optical feedback and PWM to slow a carriage as it approached a target.
-
-<details>
-<summary>Tools and coursework</summary>
-
-- **Control and robotics** · MATLAB, Simulink, Python, NumPy, system identification and feedback control
-- **Embedded systems** · C, C++, Teensy, STM32, UART, PWM and VHDL
-- **Further coursework** · Model predictive control and Kalman filtering
-
-</details>
+- **[FPGA design and verification](https://github.com/DoubelKiller/fpga-digital-design)** · [VHDL rear lights](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vhdl) and a [Chisel vending machine](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vending-machine). A 38,400-cycle test checks the fix for a one-clock display error.
+- **[DTU EcoCar rear lights](https://github.com/DoubelKiller/ecocar-electronics)** · Our team used one LED strip for running lights at 30% duty and brake lights at full power. [PCB layout](https://github.com/DoubelKiller/ecocar-electronics/blob/main/assets/pcb-layout.png) · [Firmware test](https://github.com/DoubelKiller/ecocar-electronics/blob/main/verify.cpp)
+- **[Space Adventures on STM32](https://github.com/DoubelKiller/DoubelKiller/blob/main/projects/space-adventures.md)** · I wrote the joystick controls, menus and asteroid logic in C. [My collision fix](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b) · [Regression test](https://github.com/DoubelKiller/DoubelKiller/blob/main/checks/space-adventures.sh)
+- **[LabVIEW motor positioning](https://github.com/DoubelKiller/DoubelKiller/tree/main/projects/LabVIEW%20Motor%20Positioning)** · Our team used optical feedback and PWM to slow a motorised carriage as it approached its target.
